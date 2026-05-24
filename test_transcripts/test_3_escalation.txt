@@ -1,0 +1,23 @@
+Customer: hi
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic. How can I assist you today?
+
+Customer: how much do dermal fillers cost and what are your hours?
+
+Agent: Dermal fillers at our clinic start from £250. As for our hours, we're open from Monday to Saturday, from 9 am to 7 pm.
+
+Customer: Do you guys offer laser hair removal or teeth whitening?
+
+Agent: I don't have that specific operational detail in my system files. Is there anything else regarding our booking terms, hours, or base pricing I can clarify?
+
+Customer: This is taking forever, you are completely useless.
+
+Agent: I am transferring this session to our clinical coordinator to ensure your inquiry is handled perfectly. (System Note - Escalation Reason: Expression of extreme frustration)
+
+=== EXECUTION LOOP TERMINATED ===
+
+[SYSTEM LOG]: Human Escalation Dispatched.
+Context: {
+  "triggered": true,
+  "reason": "Expression of extreme frustration"
+}

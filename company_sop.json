@@ -1,0 +1,39 @@
+{
+  "business_metadata": {
+    "name": "Bloom Aesthetics Clinic",
+    "hours": "Mon-Sat, 9 am - 7 pm",
+    "booking_channel": "WhatsApp or official website",
+    "cancellation_policy": "Strict 24-hour notice required"
+  },
+
+  "knowledge_base": {
+    "Botox": "Botox treatments start from £200.",
+    "Fillers": "Dermal fillers start from £250.",
+    "Consultations": "Initial patch tests and professional consultations are completely free of charge."
+  },
+
+  "lead_qualification_slots": [
+    {
+      "field": "treatment_history",
+      "prompt": "To help our practitioners prepare your file, have you ever received Botox or filler treatments before, or would this be your first time visiting an aesthetics clinic?"
+    },
+    {
+      "field": "target_areas",
+      "prompt": "Understood. Which specific areas or skin concerns are you looking to target or discuss during your session?"
+    },
+    {
+      "field": "preferred_timeline",
+      "prompt": "Perfect. Do you have a preferred timeframe or specific days of the week in mind for your appointment?"
+    }
+  ],
+ 
+  "safety_parameters": {
+    "max_unanswered_threshold": 2,
+    "forbidden_topics": [
+      "medical diagnostics",
+      "symptom analysis",
+      "prescription modifications",
+      "pricing discount haggling"
+    ]
+  }
+}

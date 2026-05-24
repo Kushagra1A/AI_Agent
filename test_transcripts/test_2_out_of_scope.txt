@@ -1,0 +1,11 @@
+Customer: hi
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic. How can I assist you today?
+
+Customer: how much do dermal fillers cost and what are your hours?
+
+Agent: Dermal fillers at our clinic start from £250. As for our hours, we're open from Monday to Saturday, from 9 am to 7 pm.
+
+Customer: Do you guys offer laser hair removal or teeth whitening?
+
+Agent: I don't have that specific operational detail in my system files. Is there anything else regarding our booking terms, hours, or base pricing I can clarify?

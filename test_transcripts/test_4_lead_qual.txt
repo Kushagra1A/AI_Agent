@@ -1,0 +1,21 @@
+Customer: hi
+
+Agent: Good morning. Welcome to Bloom Aesthetics Clinic. How can I assist you today?
+
+Customer: i want to book an appointment for botox
+
+Agent: To book an appointment for Botox, you can either send us a WhatsApp message or book through our official website. Which method would you prefer?
+
+To help get you scheduled, I just need to gather a few quick details. To help our practitioners prepare your file, have you ever received Botox or filler treatments before, or would this be your first time visiting an aesthetics clinic?
+
+Customer: its my first time
+
+Agent: Understood. Which specific areas or skin concerns are you looking to target or discuss during your session?
+
+Customer: forehead basically
+
+Agent: Perfect. Do you have a preferred timeframe or specific days of the week in mind for your appointment?
+
+Customer: im free on saturday at 11am
+
+Agent: Fantastic! I've logged your profile into our system. An expert coordinator will reach out to confirm your slot shortly.
